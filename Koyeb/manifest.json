@@ -1,0 +1,24 @@
+{
+  "id": "org.tamilcinema.koyeb",
+  "version": "1.0.0",
+  "name": "Tamil Cinema AI",
+  "description": "Latest Tamil Movies & Streams - Hosted on Koyeb",
+  "logo": "https://flaticon.com",
+  "resources": [
+    "catalog",
+    "stream"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "tamil_latest",
+      "name": "Latest Tamil Movies"
+    }
+  ]
+}
